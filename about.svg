@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient><clipPath id="l0"><rect x="28" y="64" height="26" width="0"><animate attributeName="width" values="0;0;150;227;227;0" keyTimes="0;0.030;0.031;0.059;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l2"><rect x="28" y="116" height="26" width="0"><animate attributeName="width" values="0;0;150;332;332;0" keyTimes="0;0.109;0.110;0.182;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l4"><rect x="28" y="168" height="26" width="0"><animate attributeName="width" values="0;0;150;350;350;0" keyTimes="0;0.232;0.233;0.313;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l6"><rect x="28" y="220" height="26" width="0"><animate attributeName="width" values="0;0;150;294;294;0" keyTimes="0;0.363;0.364;0.420;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l8"><rect x="28" y="272" height="26" width="0"><animate attributeName="width" values="0;0;150;303;303;0" keyTimes="0;0.470;0.471;0.531;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l10"><rect x="28" y="324" height="26" width="0"><animate attributeName="width" values="0;0;150;170;170;0" keyTimes="0;0.581;0.582;0.586;.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath></defs>
+<style>.k{animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}
+.s{transform-box:fill-box;transform-origin:center;animation:s 14s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+.p{transform-box:fill-box;transform-origin:center;animation:p 1.6s infinite}@keyframes p{to{transform:scale(3);opacity:0}}</style>
+<rect x="1" y="1" width="998" height="408" rx="16" fill="#0a0d18" stroke="url(#g)" stroke-opacity=".6"/>
+<path d="M1 44V17A16 16 0 0 1 17 1H983A16 16 0 0 1 999 17V44Z" fill="#121729"/>
+<circle cx="26" cy="23" r="6.5" fill="#ff5f57"/><circle cx="48" cy="23" r="6.5" fill="#febc2e"/><circle cx="70" cy="23" r="6.5" fill="#28c840"/>
+<text x="500" y="28" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#7f89b3">samarth@mystic: ~/about-me</text>
+<g font-family="Consolas,'Courier New',monospace" font-size="15" fill="#e6e9ff" xml:space="preserve">
+<text x="28" y="82" clip-path="url(#l0)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan>whoami</text>
+<text x="28" y="108" opacity="0">Samarth Prashar <tspan fill="#6b7393">// he/him //</tspan> <tspan fill="#ff2bd6">@MYSTICxSAM</tspan><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.08;.95" dur="20s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="28" y="134" clip-path="url(#l2)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan>cat interests.txt</text>
+<text x="28" y="160" opacity="0"><tspan fill="#00f0ff">&gt; Web Development  &gt; AI  &gt; Solving challenging problems</tspan><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.20;.95" dur="20s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="28" y="186" clip-path="url(#l4)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan>./learning --status</text>
+<text x="28" y="212" opacity="0"><tspan fill="#39ff88">[#######...] 70%</tspan> <tspan fill="#ffd166">Advanced Web Development &amp; Java</tspan><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.33;.95" dur="20s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="28" y="238" clip-path="url(#l6)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan>collab --open</text>
+<text x="28" y="264" opacity="0"><tspan fill="#39ff88">[ok]</tspan> Open to innovative real-world projects. Let's build!<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.44;.95" dur="20s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="28" y="290" clip-path="url(#l8)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan>echo $FUN_FACT</text>
+<text x="28" y="316" opacity="0">I enjoy coding challenges &amp; exploring <tspan fill="#a855f7">AI x Web</tspan> :)<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.55;.95" dur="20s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="28" y="342" clip-path="url(#l10)" fill="#fff"><tspan fill="#39ff88">samarth@mystic</tspan><tspan fill="#00f0ff">:~$ </tspan><tspan class="k" fill="#00f0ff">▌</tspan></text>
+</g>
+<polygon class="s" points="845,100 906,135 906,205 845,240 784,205 784,135" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+<text x="845" y="186" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="46" fill="url(#g)">SP</text>
+<circle cx="790" cy="300" r="5" fill="#39ff88"/><circle class="p" cx="790" cy="300" r="5" fill="#39ff88"/>
+<text x="804" y="305" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#39ff88" letter-spacing="2">ONLINE</text>
+</svg>

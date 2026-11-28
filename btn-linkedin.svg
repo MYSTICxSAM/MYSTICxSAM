@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="58" viewBox="0 0 230 58">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="3" y="3" width="224" height="52" rx="26"/></clipPath></defs>
+<style>.s{animation:s 2.8s ease-in-out infinite}@keyframes s{from{transform:translateX(-120px) skewX(-20deg)}60%,to{transform:translateX(290px) skewX(-20deg)}}
+.o{animation:o 2s infinite}@keyframes o{50%{stroke-opacity:.5}}</style>
+<rect class="o" x="3" y="3" width="224" height="52" rx="26" fill="#0b0d1a" stroke="url(#g)" stroke-width="2.4"/>
+<g clip-path="url(#c)"><rect class="s" width="60" height="58" fill="url(#s)"/></g>
+<g font-family="'Segoe UI',Arial,sans-serif" font-weight="700" text-anchor="middle"><text x="44" y="37" font-size="20" fill="url(#g)">in</text><text x="128" y="36" font-size="16" letter-spacing="2.5" fill="#fff">LINKEDIN</text></g>
+</svg>
